@@ -9,7 +9,7 @@
 موسيقى لكل روم صوتي في سيرفرك.
 
 [<img src="assets/add.svg" alt="Add to Discord">](https://discord.com/oauth2/authorize?client_id=1577179205286756372)
-[<img src="assets/join.svg" alt="Join our server">](https://discord.gg/ZEaBt6SN3G)
+[<img src="assets/join.svg" alt="Join our server">](https://discord.gg/atherbot)
 
 [English](README.md) · **العربية**
 
