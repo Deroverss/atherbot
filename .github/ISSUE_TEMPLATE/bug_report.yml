@@ -1,0 +1,27 @@
+name: Bug report
+description: Report an issue with AtherBot
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue without sharing private information.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: Describe the steps you took.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Do not include tokens, passwords, webhook URLs, or private server information.
